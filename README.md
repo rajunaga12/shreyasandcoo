@@ -5,3 +5,4 @@ Database taskflow uses users and tasks. No automatic SQLite migration. Sessions 
 For Render use the same Atlas database after local setup. Allow the service outbound addresses in Atlas. Set MONGODB_URI in Render environment. Node web service build command npm install --omit=dev and start command npm start. Include dist. Public admin registration is disabled on Render.
 To rebuild the frontend run npm install then npm run build.
 # shreyasandcoo
+# shreyasandco
