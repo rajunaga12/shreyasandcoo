@@ -1,0 +1,18 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "vite build",
+    "dev": "node --env-file-if-exists=.env server-mongo.mjs",
+    "production": "vite build",
+    "start": "node --env-file-if-exists=.env server-mongo.mjs"
+  },
+  "dependencies": {
+    "mongodb": "^6.20.0"
+  },
+  "devDependencies": {
+    "lucide-react": "0.468.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "vite": "5.4.21"
+  }
+}
